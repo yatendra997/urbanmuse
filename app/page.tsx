@@ -202,11 +202,11 @@ export default async function Home() {
       </section>
 
       {/* Instagram Grid */}
-      <section className="py-24 px-4 hidden md:block">
+      <section className="py-24 px-4">
         <FadeIn direction="up">
           <h2 className="text-2xl font-bold tracking-tight text-center mb-12 font-playfair">@URBANMUSE</h2>
         </FadeIn>
-        <div className="grid grid-cols-4 gap-1 max-w-[1600px] mx-auto">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-1 max-w-[1600px] mx-auto">
           {[
             "/images/insta-1.png",
             "/images/insta-2.png",
